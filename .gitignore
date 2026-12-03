@@ -5,3 +5,6 @@ __pycache__/
 
 # Claude Code work state: tracked by default. Uncomment to keep it local.
 # .claude/work/
+
+# Claude Code session notes: local only
+.claude/
